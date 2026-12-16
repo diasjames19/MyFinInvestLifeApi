@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "oBAawOZub+1kg73Yi+gM1DrfKaPyf1nVNTXr8dhLOwU=",
+  "Source": "FinInvestApi.Web",
+  "BasePath": "_content/FinInvestApi.Web",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

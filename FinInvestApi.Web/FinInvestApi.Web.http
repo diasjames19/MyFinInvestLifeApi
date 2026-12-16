@@ -1,0 +1,6 @@
+@FinInvestApi.Web_HostAddress = http://localhost:5096
+
+GET {{FinInvestApi.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
