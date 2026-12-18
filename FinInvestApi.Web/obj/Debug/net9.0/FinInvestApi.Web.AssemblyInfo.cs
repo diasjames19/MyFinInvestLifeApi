@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinInvestApi.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b37bd877d3d5122de27745bc3e0cee0a0ee91a32")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1398564eb285a092b0ca77d25c7378c8fa0b190c")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinInvestApi.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinInvestApi.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

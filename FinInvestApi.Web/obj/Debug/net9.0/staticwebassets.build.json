@@ -1,12 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "oBAawOZub+1kg73Yi+gM1DrfKaPyf1nVNTXr8dhLOwU=",
-  "Source": "FinInvestApi.Web",
-  "BasePath": "_content/FinInvestApi.Web",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
-}
+{"Version":1,"Hash":"+nTw5Ti++Bn1C+nB7EzemoHayls0ljKbb2/ALY34TLA=","Source":"FinInvestApi.Web","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
